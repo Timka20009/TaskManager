@@ -36,7 +36,7 @@ public class TaskService {
     public Task getById(Long id) {
         return repository.findById(id)
                 .orElseThrow(() -> new ResponseStatusException(
-                        HttpStatus.BAD_REQUEST,
+                        HttpStatus.NOT_FOUND,
                         "Task not found"
                 ));
     }
